@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Student Attendance Manager</string>
+    <string-array name="class_list">
+        <item>Select Class</item>
+        <item>FY</item>
+        <item>SY</item>
+        <item>TY</item>
+        <item>B.Tech</item>
+    </string-array>
+</resources>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <!-- ========== ABSOLUTE LAYOUT ========== -->
+        <AbsoluteLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:background="#BBDEFB">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Absolute Layout"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_x="20dp"
+                android:layout_y="20dp" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_x="26dp"
+                android:layout_y="80dp"
+                android:text="Button 1" />
+
+            <Button
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Button 2"
+                android:layout_x="160dp"
+                android:layout_y="80dp" />
+        </AbsoluteLayout>
+
+        <!-- ========== GRID LAYOUT ========== -->
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#C8E6C9"
+            android:columnCount="3"
+            android:padding="12dp"
+            android:layout_marginTop="16dp">
+
+            <TextView android:text="Grid 1" />
+            <TextView android:text="Grid 2" />
+            <TextView android:text="Grid 3" />
+            <TextView android:text="Grid 4" />
+            <TextView android:text="Grid 5" />
+            <TextView android:text="Grid 6" />
+        </GridLayout>
+
+        <!-- ========== LIST VIEW ========== -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="#FFE0B2"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:layout_marginTop="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ListView Example"
+                android:textStyle="bold"
+                android:textSize="18sp" />
+
+            <ListView
+                android:id="@+id/listView"
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
